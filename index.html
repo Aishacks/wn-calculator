@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kalkulator Optymalizacji Przyłącza WN (2026)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div id="app">
+  <h1>Kalkulator optymalizacji przyłącza WN</h1>
+  <p>Wersja statyczna – GitHub Pages ready</p>
+
+  <label>Moc [MW]</label>
+  <input type="number" id="power" value="100">
+
+  <label>Długość trasy [km]</label>
+  <input type="number" id="distance" value="10">
+
+  <button onclick="calculate()">Oblicz</button>
+
+  <h2>Wynik</h2>
+  <div id="result">—</div>
+
+  <canvas id="costChart" height="200"></canvas>
+</div>
+
+<script src="js/chart.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
